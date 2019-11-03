@@ -1,0 +1,2 @@
+Para el método calculoMinasAdjuntas lo he recorrido con dos for y he creado una variable contador de minas que al final de método lo retorno.
+Si alrededor de la casilla hay una mina el contador aumenta.
