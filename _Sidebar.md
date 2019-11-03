@@ -1,0 +1,1 @@
+![](https://github.com/Nadiacm2000/Buscaminas-Base-1920-GitHub/blob/master/Imagenes/mina.png)
